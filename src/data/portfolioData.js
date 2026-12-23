@@ -1,7 +1,7 @@
 import resumePdf from '../assets/Muhammed_Jaseer_Resume.pdf';
 import yassistScreenshot from '../assets/download.png';
 import yourStoreScreenshot from '../assets/yourStore.png';
-import mediaPlayerScreenshot from '../assets/mediaPlayer.png';
+import mediaPlayerScreenshot from '../assets/mediaPlayerScreenshot.png';
 import experienceCertificate from '../assets/expCert.pdf';
 import Nactet from '../assets/NACTET.pdf';
 import ignouLogo from '../assets/Ignou.jpeg';
@@ -201,7 +201,7 @@ export const PORTFOLIO_DATA = {
       image: mediaPlayerScreenshot,
     },
     {
-      title: 'Shopping-Cart',
+      title: 'Your Store', 
       category: 'Frontend',
       shortDescription:
         'A responsive e-commerce storefront featuring category filtering, search, and real-time cart calculations.',
